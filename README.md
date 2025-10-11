@@ -42,3 +42,7 @@ SD-WANs offload budget-draining circuits, provide advanced threat protection, an
 <hr />
 
 ## 3. <a name="supplemental">Supplemental Resources</a>
+
+* *[Cisco SD-WAN Official Webpage](https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html)*
+* *[Lightyear SD-WAN Solutions Official Webpage](https://lightyear.ai/solutions/wide-area-networking-wan/software-defined-wan-sdwan)*
+* *[Palo Alto Prisma SD-WAN Official Webpage](https://www.paloaltonetworks.com/sase/sd-wan)*
