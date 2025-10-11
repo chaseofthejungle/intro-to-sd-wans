@@ -12,6 +12,29 @@
 
 ## 1. <a name="sdwan">SD-WAN Advantages</a>
 
+*SD-WANs* provide advantages over traditional Wide Area Networks (WANs), particularly because older WAN technology is not natively equipped to handle remote/cloud-based environments (especially when multiple cloud environments need to be handled concurrently) and the scalability needs resulting from their traffic (especially internationally). While a classic WAN architecture can handle traditional data centers, campuses, and enterprises, the inability of traditional WANs to meet contemporary cloud support demands hinders budgets (with the inability to optimize both dedicated and backup circuits) and organizational productivity (due to bottlenecks and downtimes).
+
+SD-WANs offload budget-draining circuits, provide advanced threat protection, and allow for optimal routing solutions. Furthermore, they do this while simplifying and centralizing WAN management.
+
+**In short, SD-WANs provide:**
+
+* Centralized and Simplified Network Management.
+  + A unified, cloud-based management dashboard is provided for WAN configuration, management, and continuous security. 
+    - Zero-touch provisions are provided in a template-format, regardless of if devices are on-premises or remote.
+    - Detailed analytics (including bandwidth projections) are provided for both WAN and app performance.
+* Efficient Cloud Connectivity.
+  + WANs can be real-time extended to more-than-one public cloud without drops in performance.
+    - Various Software-as-a-Service (SaaS) apps are supported (such as M365, AWS, Dropbox, and Salesforce), with optimized workflows.
+* Increased Network Security.
+  + Network traffic is secure on both internal and cloud-based networks, with threat protection continuously integrated.
+    - Domain Name System (DNS), Next-Generation Firewalls (NGFWs), and Next-Generation Anti-Virus (NGAV) support extends to remote device endpoints.
+    - App-aware policies support both seamless access control and endpoint-to-endpoint segmentation. 
+* Improved App, Network, and User Performance.
+  + Enterprise apps benefit from consistently high availability.
+    - Multiple devices and links can be active and handle traffic concurrently (instead of one being on standby)
+  + App-aware routing supports efficient, dynamically-routed traffic.
+  + Operating expensives are optimized (e.g., MPLS is swapped out for broadband VPN services).
+
 <hr />
 
 ## 2. <a name="mpls">MPLS and SDNs</a>
