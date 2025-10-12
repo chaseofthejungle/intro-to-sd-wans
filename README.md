@@ -39,6 +39,15 @@ SD-WANs offload budget-draining circuits, provide advanced threat protection, an
 
 ## 2. <a name="mpls">MPLS and SDNs</a>
 
+*Multiprotocol Label Switching (MPLS)* is the precursor to SD-WANs, with the contemporary SD-WAN concept existing as an abstraction and extension of sorts of MPLS.
+
+* SD-WANs bring entire WAN backbone areas together, which allows for extensive, network-wide analytics to be available instantaneously. The previous technology did not enable this, because of policies and infrastructure being non-centralized.
+* SD-WANs provide cloud-aware, private connectivity that is vendor-neutral for providers and links. Furthermore, SD-WANs resolve failures by consulting centrally managed policies that direct real-time traffic handling, while MPLS was dependent upon backup links as resolution mechanisms.
+
+Ultimately, dedicated MPLS circuits are not enough for contemporary cloud-driven connectivity and security needs.
+
+*Software-Defined Networks (SDNs)* are not entirely separate from SD-WANs conceptually: in fact, SD-WANs are very much like SDNs for WANs. While SDNs abstract enterprise perimeter technology and data center network infrastructure, SD-WANs provide additional abstraction of geographical areas, providers, and link types, going beyond enterprise perimeters while featuring strong security.
+
 <hr />
 
 ## 3. <a name="supplemental">Supplemental Resources</a>
