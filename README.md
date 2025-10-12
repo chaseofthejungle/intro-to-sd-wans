@@ -1,6 +1,6 @@
 # Intro to SD-WANs Overview Guide
 
-**TODO:** A brief overview guide to SD-WANs and their role in computer networking.
+**Description/Overview:** Classic Wide Area Networks (WANs) connect users at distinct locations/campuses to server-hosted data center apps. Traditionally, dedicated Multiprotocol Label Switching (MPLS) circuits have been employed to provide consistent connectivity and security, but today's cloud-based networks and apps introduce new demands that classic WANs and MPLS are not prepared to handle. SD-WANs optimize resource utilization (e.g., bandwidth) for concurrent, multi-cloud deployments/configurations, provide a mechanism for centralized and simplified management, maintain confidentiality and compliance of critical data, and keep user app performance strong while reducing operational expenses and handling the intense traffic of today's remotely-driven networks.
 
 #### Table of Contents
 
