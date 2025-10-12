@@ -5,8 +5,9 @@
 #### Table of Contents
 
 1. [SD-WAN Advantages](#sdwan)
-2. [MPLS and SDNs](#mpls)
-3. [Supplemental Resources](#supplemental)
+2. [Cisco SD-WAN](#cisco)
+3. [MPLS and SDNs](#mpls)
+4. [Supplemental Resources](#supplemental)
 
 <hr />
 
@@ -37,7 +38,13 @@ SD-WANs offload budget-draining circuits, provide advanced threat protection, an
 
 <hr />
 
-## 2. <a name="mpls">MPLS and SDNs</a>
+## 2. <a name="cisco">Cisco SD-WAN</a>
+
+(TODO)
+
+<hr />
+
+## 3. <a name="mpls">MPLS and SDNs</a>
 
 *Multiprotocol Label Switching (MPLS)* is the precursor to SD-WANs, with the contemporary SD-WAN concept existing as an abstraction and extension of sorts of MPLS.
 
@@ -50,7 +57,7 @@ Ultimately, dedicated MPLS circuits are not enough for contemporary cloud-driven
 
 <hr />
 
-## 3. <a name="supplemental">Supplemental Resources</a>
+## 4. <a name="supplemental">Supplemental Resources</a>
 
 * *[Cisco SD-WAN Official Webpage](https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html)*
 * *[Lightyear SD-WAN Solutions Official Webpage](https://lightyear.ai/solutions/wide-area-networking-wan/software-defined-wan-sdwan)*
